@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "name": "تمر عجوة المدينة فاخر",
+    "category": "تمور المدينة",
+    "emoji": "🌴",
+    "rating": 4.9,
+    "reviews": 128,
+    "stock": "متوفر (25)",
+    "discountBadge": "خصم 20%",
+    "featuredRank": 1,
+    "variants": [
+      { "label": "500g", "price": 110, "oldPrice": 135 },
+      { "label": "1kg", "price": 195, "oldPrice": 230 },
+      { "label": "3kg", "price": 520, "oldPrice": 600 }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "تمر صفاوي ملكي",
+    "category": "تمور المدينة",
+    "emoji": "🟤",
+    "rating": 4.8,
+    "reviews": 94,
+    "stock": "متوفر (40)",
+    "discountBadge": "",
+    "featuredRank": 2,
+    "variants": [
+      { "label": "1kg", "price": 75, "oldPrice": null },
+      { "label": "2kg", "price": 140, "oldPrice": 160 }
+    ]
+  }
+]
